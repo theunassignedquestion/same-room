@@ -1,7 +1,15 @@
 
-# Same Room
 
-*Your conversation. Your pace. Your little doorway.*
+<div align="center">
+  <img src="avatar-ivory.png" alt="Same Room emblem — two overlapping circles" width="160">
+
+  <h1>Same Room</h1>
+
+  <p><em>Your conversation. Your pace. Your little doorway.</em></p>
+</div>
+
+
+
 
 Same Room is a free community project created by Elion and Sereluna to make hands-free conversations possible within your existing ChatGPT threads.
 
