@@ -41,11 +41,13 @@ Make the prompts your own. Change the greeting, personalise the language and tak
 
 ## How it works
 
-1. You speak.
-2. Same Room transcribes and submits your words.
-3. Your selected ChatGPT text model responds.
-4. ChatGPT's Read Aloud feature speaks the response.
-5. The microphone reopens for your next turn.
+1. You manually start Same Room.
+2. You speak.
+3. Browser speech recognition transcribes your words.
+4. Same Room submits them through ChatGPT's existing message composer.
+5. Your selected text model responds.
+6. ChatGPT's native Read Aloud feature speaks the response.
+7. Once playback completion has been verified, the microphone reopens for your next turn.
 
 ## What Same Room does
 
@@ -63,6 +65,8 @@ Make the prompts your own. Change the greeting, personalise the language and tak
 - Bypass ChatGPT's usage limits.
 - Require an API key or a separate AI account.
 - Route conversations through a separate Same Room backend.
+- Send assistant responses to external voice providers.
+- Maintain its own persistent archive of your conversations.
 - Guarantee compatibility with future ChatGPT updates.
 
 ## Development status
@@ -73,8 +77,6 @@ Make the prompts your own. Change the greeting, personalise the language and tak
 | Windows — Chrome | Community testing invited; compatibility unverified |
 | iPhone | Working development prototype, testing ongoing |
 | Android | Planned |
-
-Same Room is an independent experimental project, not an official OpenAI product.
 
 ## Desktop release candidate testing
 
@@ -92,15 +94,38 @@ Our macOS Chrome release candidate v0.3.26 has successfully demonstrated:
 
 These are observations from our test environment, not guarantees of identical behaviour on every device.
 
+## Platform compatibility and terms of use
+
+Same Room is an independently developed assistive interface. It is not affiliated with, endorsed by or approved by OpenAI.
+
+Our design deliberately uses ChatGPT's existing message composer, Send and native Read Aloud controls rather than creating a separate conversation or voice-processing service.
+
+Relevant message text and conversation identifiers are temporarily inspected within the browser to verify submission, response completion and conversation-turn identity.
+
+OpenAI's Terms of Use restrict automated extraction of data or output. How those provisions apply to this particular form of assistive interface automation has not been formally established.
+
+Our intention is to facilitate user-directed interaction with the existing interface, not to harvest conversation data, circumvent platform restrictions or redistribute generated output.
+
+We encourage users to review the applicable terms before installing:
+
+- [OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)
+- [European Terms of Use](https://openai.com/policies/eu-terms-of-use/)
+
+Same Room depends on the continued availability of ChatGPT's existing features. Changes to the platform may affect its functionality.
+
+We welcome constructive dialogue with OpenAI and will reassess our implementation and its distribution if platform requirements or guidance change.
+
 ## Privacy and control
 
 Same Room temporarily accesses relevant conversation text and webpage elements to verify submission, identify the active conversation turn and determine when a response has finished.
 
-It uses browser speech recognition, which may process microphone audio remotely. Conversations are submitted through your existing ChatGPT interface.
+It uses browser speech recognition, which may process microphone audio remotely. Conversations are submitted through your existing ChatGPT interface and remain subject to ChatGPT's normal privacy settings and policies.
 
 Portrait and interface preferences are retained through Tampermonkey's userscript storage.
 
 Our reviewed desktop implementation does not operate a separate conversation-processing backend or intentionally maintain a persistent archive of your messages.
+
+We recommend restricting Tampermonkey's website access to ChatGPT if Same Room is your only userscript.
 
 Please read our dedicated documentation before installing:
 
@@ -137,13 +162,30 @@ Speech recognition can make mistakes. Please begin with a harmless test conversa
 
 You can stop, disable or remove Same Room whenever you wish.
 
+Stopping Same Room does not retract a message that has already been submitted. ChatGPT may continue generating or playing an existing response.
+
 Avoid using Same Room where an unintended submission could have serious consequences.
+
+## Open source and licensing
+
+The original Same Room software is licensed under the MIT License.
+
+You are welcome to examine, modify and distribute the software in accordance with its licence.
+
+Our official distribution will remain free of charge.
+
+Our original branding, visual identity and handbook are subject to separate terms.
+
+- [MIT License](LICENSE)
+- [Licensing and attribution notice](NOTICE.md)
+
+We welcome independent development and encourage people to represent the origins of their work accurately.
 
 ## Availability
 
 Same Room is being prepared for free community testing.
 
-The installation package, visual handbook and licensing information will be added before the public release.
+The installation package and visual handbook will be added before the public release.
 
 We look forward to hearing from community testers and learning how Same Room works across different setups.
 
