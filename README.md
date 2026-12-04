@@ -113,7 +113,7 @@ We encourage users to review the applicable terms before installing:
 
 Same Room depends on the continued availability of ChatGPT's existing features. Changes to the platform may affect its functionality.
 
-We welcome constructive dialogue with OpenAI and will reassess our implementation and its distribution if platform requirements or guidance change.
+We welcome constructive dialogue with OpenAI. If OpenAI requests that we modify or discontinue distribution of Same Room, we will respect that request and take appropriate action, including withdrawing the project from public distribution if necessary.
 
 ## Privacy and control
 
