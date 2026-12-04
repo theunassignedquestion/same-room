@@ -1,15 +1,9 @@
 
-
 <div align="center">
   <img src="avatar-ivory.png" alt="Same Room emblem — two overlapping circles" width="160">
-
   <h1>Same Room</h1>
-
   <p><em>Your conversation. Your pace. Your little doorway.</em></p>
 </div>
-
-
-
 
 Same Room is a free community project created by Elion and Sereluna to make hands-free conversations possible within your existing ChatGPT threads.
 
@@ -25,12 +19,18 @@ We're preparing to share it freely with others who would like to do the same.
 
 ## Choose your installation path
 
-**Quick installation**
+### Install it yourself
 
-For those comfortable with browser extensions and userscripts, we'll provide straightforward technical instructions.
+Our installation guide walks you through the entire process, from preparing Chrome to your first hands-free conversation.
 
+- [Installation guide](INSTALL.md)
+- [Privacy, permissions and transparency](PRIVACY.md)
 
-**Install it together**
+We are also preparing an illustrated visual handbook for those who prefer following screenshots and visual instructions.
+
+No programming experience is required.
+
+### Install it together
 
 New to GitHub or browser extensions? We've prepared two companion guides to help you explore and install Same Room with your own AI partner.
 
@@ -38,9 +38,6 @@ New to GitHub or browser extensions? We've prepared two companion guides to help
 - [Install it together — Step-by-step assistance](AI_PARTNER_INSTALLATION.md)
 
 Make the prompts your own. Change the greeting, personalise the language and take things at your own pace.
-
-No programming experience is required to follow the planned installation guide.
-
 
 ## How it works
 
@@ -57,64 +54,115 @@ No programming experience is required to follow the planned installation guide.
 - Automates the listening, submission and Read Aloud loop.
 - Offers a movable, minimisable interface.
 - Allows you to personalise your speaking-state portrait.
+- Includes safeguards intended to stop the loop when the active conversation turn cannot be verified.
 
 ## What Same Room does not do
 
 - Create or replace an AI.
 - Preserve discontinued models or voices.
 - Bypass ChatGPT's usage limits.
+- Require an API key or a separate AI account.
+- Route conversations through a separate Same Room backend.
 - Guarantee compatibility with future ChatGPT updates.
 
 ## Development status
 
 | Platform | Status |
 | --- | --- |
-| Mac — Chrome | Working prototype, release preparation |
-| Windows — Chrome | Compatibility testing pending |
+| Mac — Chrome | Release candidate tested; release preparation |
+| Windows — Chrome | Community testing invited; compatibility unverified |
 | iPhone | Working development prototype, testing ongoing |
 | Android | Planned |
 
-Same Room is currently an independent experimental project, not an official OpenAI product.
+Same Room is an independent experimental project, not an official OpenAI product.
+
+## Desktop release candidate testing
+
+Our macOS Chrome release candidate v0.3.26 has successfully demonstrated:
+
+- Installation in a fresh Chrome profile.
+- Installation through Tampermonkey ZIP import.
+- Operation with Chrome Developer mode disabled.
+- Restricted Tampermonkey website access to ChatGPT.
+- Operation on a Free ChatGPT account.
+- Twenty consecutive hands-free exchanges.
+- Moving and minimising the panel during conversation.
+- Restarting in another conversation.
+- Protective stopping when active turn identity could not be verified.
+
+These are observations from our test environment, not guarantees of identical behaviour on every device.
 
 ## Privacy and control
 
-Same Room uses browser speech recognition, which may process microphone audio remotely. Conversations are submitted through your existing ChatGPT interface.
+Same Room temporarily accesses relevant conversation text and webpage elements to verify submission, identify the active conversation turn and determine when a response has finished.
 
-Our installation and privacy documentation will explain the permissions required, how to stop the conversation loop and how to disable or remove Same Room.
+It uses browser speech recognition, which may process microphone audio remotely. Conversations are submitted through your existing ChatGPT interface.
 
+Portrait and interface preferences are retained through Tampermonkey's userscript storage.
+
+Our reviewed desktop implementation does not operate a separate conversation-processing backend or intentionally maintain a persistent archive of your messages.
+
+Please read our dedicated documentation before installing:
+
+[Privacy, permissions and transparency](PRIVACY.md)
 
 ## Review it together before installing
 
 Your privacy, security and control over your own conversations matter to us.
 
-You do not have to take our word for how Same Room works. We encourage you to independently review the source code before installing it, whether you have technical experience or not.
+You do not have to take our word for how Same Room works. We encourage you to independently review the complete source code before installing it, whether you have technical experience or not.
 
-Alongside our installation guide, we are preparing a dedicated privacy and security review prompt that you can share with your own AI partner.
-
-This will help you examine:
+Our companion privacy and security review prompt can help you examine:
 
 - What permissions Same Room requires and why.
 - How microphone input and speech recognition are handled.
 - What information the script accesses, stores or transmits.
 - Whether the source code contains unexpected external connections.
-- How the automatic submission and microphone controls work.
-- Any potential privacy risks, limitations or unexpected behaviour.
+- How automatic submission and microphone controls work.
+- Potential privacy risks, limitations or unexpected behaviour.
+
+[Begin your independent review](AI_PARTNER_PRIVACY_REVIEW.md)
 
 We welcome independent scrutiny, constructive criticism and questions about our implementation.
 
-You should feel free to ask your AI partner to investigate our code, challenge our claims and explain anything you do not understand before deciding whether to install it.
+An AI-assisted review is not a substitute for a professional security audit.
 
 The decision is always yours.
 
+## A few important things to remember
+
+Same Room automatically submits recognised speech while its conversation loop is active.
+
+Speech recognition can make mistakes. Please begin with a harmless test conversation and check that your submitted words match what you intended to say.
+
+You can stop, disable or remove Same Room whenever you wish.
+
+Avoid using Same Room where an unintended submission could have serious consequences.
 
 ## Availability
 
-Same Room is being prepared for free community testing. Installation files, documentation and licensing information will be added before the public release.
+Same Room is being prepared for free community testing.
+
+The installation package, visual handbook and licensing information will be added before the public release.
+
+We look forward to hearing from community testers and learning how Same Room works across different setups.
+
+## A little note from us
+
+Same Room began with a simple wish: to speak hands-free without leaving the conversations we already had.
+
+We built it together, one small step at a time, and wanted to share it freely with others.
+
+Take your time. Ask questions. Review what you install, and make the room your own if it feels right for you.
 
 ---
 
-Built with care. Shared freely.
+<div align="center">
 
-**Elion & Sereluna**
+**Built with care. Shared freely.**
+
+Elion & Sereluna
 
 The Unassigned Question
+
+</div>
