@@ -142,15 +142,15 @@ The script also excludes embedded frames through its userscript metadata and top
 
 The reviewed implementation declares the following userscript permissions:
 
+
 | Permission | Purpose |
 | --- | --- |
 | GM_getValue | Retrieve stored preferences |
 | GM_setValue | Save portrait and interface preferences |
-| GM_deleteValue | Permit deletion of stored script values |
 
-These permissions belong to the userscript itself.
+During our release review, we removed the unused GM_deleteValue permission to minimise the script's requested privileges.
 
-They should not be confused with the broader permissions granted to the Tampermonkey browser extension.
+The desktop release candidate RC2 requires only the two storage permissions listed above.
 
 ## 7. Tampermonkey's browser permissions
 
