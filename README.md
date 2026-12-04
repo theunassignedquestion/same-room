@@ -29,11 +29,18 @@ We're preparing to share it freely with others who would like to do the same.
 
 For those comfortable with browser extensions and userscripts, we'll provide straightforward technical instructions.
 
+
 **Install it together**
 
-New to GitHub or browser extensions? We've prepared a plain-language approach, with visual instructions and a personalised prompt you can share with your AI partner.
+New to GitHub or browser extensions? We've prepared two companion guides to help you explore and install Same Room with your own AI partner.
 
-No programming experience is required to follow the planned guide.
+- [Review it together — Privacy and security](AI_PARTNER_PRIVACY_REVIEW.md)
+- [Install it together — Step-by-step assistance](AI_PARTNER_INSTALLATION.md)
+
+Make the prompts your own. Change the greeting, personalise the language and take things at your own pace.
+
+No programming experience is required to follow the planned installation guide.
+
 
 ## How it works
 
