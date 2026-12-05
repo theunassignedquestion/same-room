@@ -185,13 +185,19 @@ Our original branding, visual identity and handbook are subject to separate term
 
 We welcome independent development and encourage people to represent the origins of their work accurately.
 
+
 ## Availability
 
-Same Room is being prepared for free community testing.
+Same Room v0.3.26 RC2 is our first free community testing release for desktop Chrome on macOS.
 
-The installation package and visual handbook will be added before the public release.
+- [Download Same Room — Releases](https://github.com/theunassignedquestion/same-room/releases)
+- [Visual Handbook (PDF)](Same-Room-Visual-Handbook.pdf)
+- [Installation instructions](INSTALL.md)
 
-We look forward to hearing from community testers and learning how Same Room works across different setups.
+Download the named Same Room installation ZIP from the release assets, rather than GitHub's automatically generated source code archives.
+
+Windows compatibility remains unverified. We welcome constructive feedback from community testers across different setups.
+
 
 ## A little note from us
 
