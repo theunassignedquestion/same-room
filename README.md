@@ -26,7 +26,11 @@ Our installation guide walks you through the entire process, from preparing Chro
 - [Installation guide](INSTALL.md)
 - [Privacy, permissions and transparency](PRIVACY.md)
 
-We are also preparing an illustrated visual handbook for those who prefer following screenshots and visual instructions.
+
+Prefer visual instructions? Our illustrated 16-page handbook guides you through installation, personalisation, your first conversation and troubleshooting.
+
+- [Download the Same Room Visual Handbook (PDF)](Same-Room-Visual-Handbook.pdf)
+
 
 No programming experience is required.
 
