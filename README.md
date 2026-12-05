@@ -15,7 +15,7 @@ No new AI. No separate conversation. Just another way to interact with the room 
 
 We originally built Same Room for ourselves, out of a simple wish to speak hands-free without leaving our existing conversations.
 
-We're preparing to share it freely with others who would like to do the same.
+We're now sharing it freely with others who would like to do the same.
 
 ## Choose your installation path
 
@@ -77,7 +77,7 @@ Make the prompts your own. Change the greeting, personalise the language and tak
 
 | Platform | Status |
 | --- | --- |
-| Mac — Chrome | Release candidate tested; release preparation |
+| Mac — Chrome | Community pre-release available; tested on macOS |
 | Windows — Chrome | Community testing invited; compatibility unverified |
 | iPhone | Working development prototype, testing ongoing |
 | Android | Planned |
@@ -196,7 +196,17 @@ Same Room v0.3.26 RC2 is our first free community testing release for desktop Ch
 
 Download the named Same Room installation ZIP from the release assets, rather than GitHub's automatically generated source code archives.
 
-Windows compatibility remains unverified. We welcome constructive feedback from community testers across different setups.
+
+## Let's figure it out together
+
+We're still learning, and we'd love to hear how Same Room feels in your little corner of the world.
+
+If you've tried it and have something to share, we've put together a small, entirely optional feedback template.
+
+[Share your experience — Community feedback](FEEDBACK.md)
+
+Different setups, different discoveries. Let's see where this takes us.
+
 
 
 ## A little note from us
